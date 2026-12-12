@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --pink: #ed347b;
+  --deep-pink: #c91b64;
+  --purple: #c78be9;
+  --text: #79365f;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 28px 16px;
+  display: grid;
+  place-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 15% 20%, #fff8ff 0 2px, transparent 3px),
+    radial-gradient(circle at 80% 15%, #ffffffaa 0 2px, transparent 4px),
+    radial-gradient(circle at 75% 75%, #ffffffaa 0 2px, transparent 4px),
+    linear-gradient(145deg, #eab9f2, #ffb6d8 48%, #dcb7f5);
+  background-size: 85px 85px, 130px 130px, 110px 110px, auto;
+}
+
+.calculator {
+  width: min(100%, 520px);
+  padding: 30px 24px 22px;
+  text-align: center;
+  border: 1px solid #ffffffa8;
+  border-radius: 30px;
+  background: #ffffff48;
+  box-shadow: 0 18px 50px #a8498b35;
+  backdrop-filter: blur(8px);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #ffffff80;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 19px;
+  font-weight: 800;
+  text-decoration: none;
+  text-shadow: 0 2px 5px #9b477b55;
+}
+
+.brand-mark {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffffff70;
+  color: var(--deep-pink);
+  font-size: 19px;
+  text-shadow: none;
+}
+
+.page-title {
+  margin: 0;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  text-shadow: 0 2px 5px #9b477b55;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(28px, 7vw, 42px);
+  font-weight: 700;
+  text-shadow: 0 2px 5px #9b477b55;
+}
+
+h1 {
+  margin: 0;
+  color: white;
+  font-size: clamp(64px, 16vw, 100px);
+  line-height: 1.05;
+  text-shadow: 0 5px 7px #9b477b55;
+}
+
+h1 span {
+  color: #fff4fb;
+}
+
+.free {
+  margin: 6px 0 12px;
+  color: white;
+  font-size: 25px;
+  font-weight: 700;
+  text-shadow: 0 2px 5px #9b477b55;
+}
+
+.heart-area {
+  position: relative;
+  width: 220px;
+  height: 205px;
+  margin: 8px auto 18px;
+  display: grid;
+  place-items: center;
+}
+
+.big-heart {
+  position: absolute;
+  font-size: 170px;
+  line-height: 1;
+  filter: drop-shadow(0 8px 7px #a3215c55);
+  animation: heartbeat 1.6s ease-in-out infinite;
+}
+
+.score {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-size: 58px;
+  font-weight: 800;
+  text-shadow: 0 3px 6px #8b164d80;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  12% { transform: scale(1.06); }
+  24% { transform: scale(1); }
+  36% { transform: scale(1.04); }
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.name-field {
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0 18px;
+  border: 1px solid #ffffff;
+  border-radius: 18px;
+  background: #fff9ffed;
+  box-shadow: 0 6px 14px #8d397d24;
+}
+
+.name-field span {
+  font-size: 28px;
+}
+
+.name-field input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #66334f;
+  font-size: 20px;
+}
+
+.name-field input::placeholder {
+  color: #a47b99;
+}
+
+button {
+  min-height: 62px;
+  margin-top: 7px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(100deg, #f33178, #d82c91);
+  color: white;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 17px #a52b6a35;
+  transition: transform .15s ease, filter .15s ease;
+}
+
+button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+}
+
+button:focus-visible, input:focus-visible {
+  outline: 3px solid #9d3b9c;
+  outline-offset: 3px;
+}
+
+.result {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 20px;
+  background: #fff7fc;
+}
+
+.result h2 {
+  margin: 0 0 8px;
+  color: var(--deep-pink);
+  font-size: 27px;
+}
+
+.result p {
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.again {
+  min-height: 48px;
+  margin: 0;
+  font-size: 16px;
+}
+
+.disclaimer {
+  margin: 18px 4px 8px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+footer {
+  margin-top: 10px;
+  color: #9c5686;
+  font-size: 13px;
+}
+
+@media (max-width: 380px) {
+  .calculator { padding: 24px 16px 18px; }
+  .heart-area { transform: scale(.9); margin-top: 0; margin-bottom: 4px; }
+  .name-field input { font-size: 17px; }
+  button { font-size: 16px; }
+}

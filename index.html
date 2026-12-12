@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A fun, free love calculator. Enter two names and get a playful love score.">
+  <title>Free Love Calculator ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <header class="page-header">
+      <a class="brand" href="#" aria-label="Ghabyy home">
+        <span class="brand-mark" aria-hidden="true">♥</span>
+        <span>Ghabyy</span>
+      </a>
+      <p class="page-title">Love calculator</p>
+    </header>
+
+    <header class="heading">
+      <p class="eyebrow">Check Your</p>
+      <h1>Love <span>%</span></h1>
+      <p class="free">- Free Love Calculator -</p>
+    </header>
+
+    <section class="heart-area" aria-live="polite">
+      <div class="big-heart">❤️</div>
+      <div class="score" id="score">?%</div>
+    </section>
+
+    <form id="loveForm" class="form">
+      <label class="name-field">
+        <span aria-hidden="true">💗</span>
+        <input id="yourName" type="text" placeholder="Your Name" maxlength="40" autocomplete="name" required>
+      </label>
+      <label class="name-field">
+        <span aria-hidden="true">💗</span>
+        <input id="partnerName" type="text" placeholder="Partner's Name" maxlength="40" required>
+      </label>
+      <button type="submit">Try The Free Love Calculator</button>
+    </form>
+
+    <section id="result" class="result" hidden aria-live="polite">
+      <h2 id="resultTitle"></h2>
+      <p id="resultMessage"></p>
+      <button type="button" id="tryAgain" class="again">Try Another Couple</button>
+    </section>
+
+    <p class="disclaimer">Just for fun ❤️ This score is not a scientific measure of love or compatibility.</p>
+    <footer>Made with love 💕</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
